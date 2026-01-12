@@ -8,8 +8,8 @@ export const navLinks = [
   },
   {
     Icon: ListTodoIcon,
-    name: "Todos",
-    path: "/todos",
+    name: "URLS",
+    path: "/urls",
   },
   {
     Icon: User,
@@ -18,4 +18,4 @@ export const navLinks = [
   },
 ];
 
-export const hideSidebarPaths = ["/login", "/register"];
+export const hideSidebarPaths = ["/login", "/register", "/"];

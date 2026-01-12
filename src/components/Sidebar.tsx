@@ -27,7 +27,7 @@ export default function Sidebar() {
   return (
     <div className="min-w-48 w-48 h-screen bg-gray-100 p-4 flex flex-col gap-4 sticky top-0 left-0">
       <div>
-        <h2 className="text-xl font-bold mb-6">Random Todo</h2>
+        <h2 className="text-xl font-bold mb-6">Random URL Shortener</h2>
       </div>
       <div className="w-full space-y-1">
         {navLinks.map(({ name, path, Icon }, i) => (
@@ -75,4 +75,3 @@ export default function Sidebar() {
     </div>
   );
 }
-//eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MzdlYWE3MWZlNTMxYzY3Y2E1MTgxMiIsInR5cGUiOiJyZWZyZXNoIiwiaWF0IjoxNzY2NDE0MDkwLCJleHAiOjE3NjkwMDYwOTB9.dMMGu5cw1aAXMMbVg8CNCFMxmroYdQ2WMRzxXArZUxc
